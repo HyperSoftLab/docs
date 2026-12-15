@@ -41,6 +41,7 @@
     - [Настройка](modules/alert-pack/setup.md)
     - [Использование](modules/alert-pack/guide.md)
   - [Таблица активных оповещений](modules/alert-pack/alert-table-labels.md)
+  - [Оповещения на графиках](modules/panel-alerts.md)
   - [Инфраструктурный мониторинг](modules/infra.md)
   - [Kubernetes](modules/kubernetes.md)
     - [Настройка](modules/kubernetes/setup.md)
